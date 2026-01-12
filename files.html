@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Files</title>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="موقع ويب احترافي تم تطويره باستخدام HTML و CSS و JavaScript، يحتوي على تصميم متجاوب، تفاعلات ديناميكية، وتجربة مستخدم سلسة، ويعرض مهاراتي ومشاريعي في تطوير الويب."
+    />
+    <meta
+      name="keywords"
+      content="HTML, CSS, JavaScript, Web Development, Front End, Responsive Design, Portfolio, Web Projects, UI, UX"
+    />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Render All Elements Normally  -->
+    <link rel="stylesheet" href="CSS/normalize.css" />
+    <!-- Font Awesome Library -->
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&#038;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Main Template CSS File -->
+    <link rel="stylesheet" href="CSS/framework.css" />
+    <link rel="stylesheet" href="CSS/master.css" />
+  </head>
+  <body>
+    <div class="page d-flex">
+      <div class="sidebar bg-white p-20 p-relative">
+        <h3 class="p-relative text-c mt-0">Moaz</h3>
+        <ul>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="index.html"
+            >
+              <i class="fa-regular fa-chart-bar fa-fw"></i>
+              <span class="hide-mobile">Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="settings.html"
+            >
+              <i class="fa-solid fa-gear fa-fw"></i>
+              <span class="hide-mobile">Settings</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="profile.html"
+            >
+              <i class="fa-regular fa-user fa-fw"></i>
+              <span class="hide-mobile">Profile</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="projects.html"
+            >
+              <i class="fa-solid fa-diagram-project fa-fw"></i>
+              <span class="hide-mobile">Projects</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="courses.html"
+            >
+              <i class="fa-solid fa-graduation-cap fa-fw"></i>
+              <span class="hide-mobile">Courses</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="friends.html"
+            >
+              <i class="fa-regular fa-circle-user fa-fw"></i>
+              <span class="hide-mobile">Friends</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="active d-flex align-center fs-14 c-black rad-6 p-10"
+              href="files.html"
+            >
+              <i class="fa-regular fa-file fa-fw"></i>
+              <span class="hide-mobile">Files</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="plans.html"
+            >
+              <i class="fa-regular fa-credit-card fa-fw"></i>
+              <span class="hide-mobile">Plans</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="content w-full">
+        <!-- Start Head Section -->
+        <div class="head bg-white p-15 between-flex">
+          <div class="search p-relative">
+            <input class="p-10" type="search" placeholder="Type A Keyword" />
+          </div>
+          <div class="icons d-flex align-center">
+            <span class="notification p-relative">
+              <i class="fa-regular fa-bell fa-lg"></i>
+            </span>
+            <img src="Images/avatar.png" alt="Image" draggable="false" />
+          </div>
+        </div>
+        <!-- End Head Section -->
+        <h1 class="p-relative">Files</h1>
+        <div class="files-page d-flex m-20 gap-20">
+          <div class="files-stats s-p">
+            <h2 class="mt-0 mb-15 text-c-mobile">Files Statistics</h2>
+            <div
+              class="bor d-flex align-center border-eee p-10 rad-6 mb-15 fs-13"
+            >
+              <i
+                class="fa-regular fa-file-pdf fa-lg blue center-flex c-blue icon"
+              ></i>
+              <div class="info">
+                <span>PDf Files</span>
+                <span class="d-block c-grey mt-5">130</span>
+              </div>
+              <div class="size c-grey">6.5GB</div>
+            </div>
+            <div
+              class="bor d-flex align-center border-eee p-10 rad-6 mb-15 fs-13"
+            >
+              <i
+                class="fa-regular fa-images fa-lg green center-flex c-green icon"
+              ></i>
+              <div class="info">
+                <span>Images</span>
+                <span class="d-block c-grey mt-5">115 Files</span>
+              </div>
+              <div class="size c-grey">3.5GB</div>
+            </div>
+            <div
+              class="bor d-flex align-center border-eee p-10 rad-6 mb-15 fs-13"
+            >
+              <i
+                class="fa-regular fa-file-word fa-lg red center-flex c-red icon"
+              ></i>
+              <div class="info">
+                <span>Word Files</span>
+                <span class="d-block c-grey mt-5">110 Files</span>
+              </div>
+              <div class="size c-grey">3.2GB</div>
+            </div>
+            <div
+              class="bor d-flex align-center border-eee p-10 rad-6 mb-15 fs-13"
+            >
+              <i
+                class="fa-solid fa-file-csv fa-lg orange center-flex c-orange icon"
+              ></i>
+              <div class="info">
+                <span>CSV Files</span>
+                <span class="d-block c-grey mt-5">99 Files</span>
+              </div>
+              <div class="size c-grey">2.9GB</div>
+            </div>
+            <a
+              class="upload bg-blue c-white fs-13 d-block w-fit"
+              href="files.html"
+            >
+              <i class="fa-solid fa-angles-up mr-10"></i>
+              Upload
+            </a>
+          </div>
+          <div class="files-content d-grid gap-20">
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/pdf.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.PDF</div>
+              <p class="c-grey fs-13">Moaz</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>5.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/avi.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.avi</div>
+              <p class="c-grey fs-13">Admin</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/eps.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.eps</div>
+              <p class="c-grey fs-13">Uploader</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/psd.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.psd</div>
+              <p class="c-grey fs-13">Moaz</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/dll.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.dll</div>
+              <p class="c-grey fs-13">Coder</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>2.2MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/png.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.png</div>
+              <p class="c-grey fs-13">Designer</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>1.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/dll.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.dll</div>
+              <p class="c-grey fs-13">Coder</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>2.2MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/png.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.png</div>
+              <p class="c-grey fs-13">Designer</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>1.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/psd.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.psd</div>
+              <p class="c-grey fs-13">Moaz</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/pdf.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.PDF</div>
+              <p class="c-grey fs-13">Moaz</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>5.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/avi.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.avi</div>
+              <p class="c-grey fs-13">Admin</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img class="mt-15 mb-15" src="Images/Files/eps.svg" alt=Image"
+                draggable="false" />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.eps</div>
+              <p class="c-grey fs-13">Uploader</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/pdf.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.PDF</div>
+              <p class="c-grey fs-13">Moaz</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>5.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/avi.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.avi</div>
+              <p class="c-grey fs-13">Admin</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/eps.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.eps</div>
+              <p class="c-grey fs-13">Uploader</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/psd.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.psd</div>
+              <p class="c-grey fs-13">Moaz</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/dll.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.dll</div>
+              <p class="c-grey fs-13">Coder</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>2.2MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/png.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.png</div>
+              <p class="c-grey fs-13">Designer</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>1.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/dll.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.dll</div>
+              <p class="c-grey fs-13">Coder</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>2.2MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/png.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.png</div>
+              <p class="c-grey fs-13">Designer</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>1.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/psd.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.psd</div>
+              <p class="c-grey fs-13">Moaz</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>15.1MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/pdf.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.PDF</div>
+              <p class="c-grey fs-13">Moaz</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>5.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/avi.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.avi</div>
+              <p class="c-grey fs-13">Admin</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>12.5MB</span>
+              </div>
+            </div>
+            <div class="file bg-white p-10 rad-10">
+              <i class="fa-solid fa-download c-grey p-absolute cursor"></i>
+              <div class="icon text-c">
+                <img
+                  class="mt-15 mb-15"
+                  src="Images/Files/eps.svg"
+                  alt="Image"
+                  draggable="false"
+                />
+              </div>
+              <div class="text-c mb-10 fs-14">My-File.eps</div>
+              <p class="c-grey fs-13">Uploader</p>
+              <div class="info between-flex mt-10 pt-10 fs-13 c-grey">
+                <span>05/08/2025</span>
+                <span>2.7MB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-to-top">
+      <i class="fas fa-angle-double-up"></i>
+    </div>
+    <script src="JS/main.js"></script>
+  </body>
+</html>

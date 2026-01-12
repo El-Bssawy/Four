@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Friend</title>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="موقع ويب احترافي تم تطويره باستخدام HTML و CSS و JavaScript، يحتوي على تصميم متجاوب، تفاعلات ديناميكية، وتجربة مستخدم سلسة، ويعرض مهاراتي ومشاريعي في تطوير الويب."
+    />
+    <meta
+      name="keywords"
+      content="HTML, CSS, JavaScript, Web Development, Front End, Responsive Design, Portfolio, Web Projects, UI, UX"
+    />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Render All Elements Normally  -->
+    <link rel="stylesheet" href="CSS/normalize.css" />
+    <!-- Font Awesome Library -->
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&#038;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Main Template CSS File -->
+    <link rel="stylesheet" href="CSS/framework.css" />
+    <link rel="stylesheet" href="CSS/master.css" />
+  </head>
+  <body>
+    <div class="page d-flex">
+      <div class="sidebar bg-white p-20 p-relative">
+        <h3 class="p-relative text-c mt-0">Moaz</h3>
+        <ul>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="index.html"
+            >
+              <i class="fa-regular fa-chart-bar fa-fw"></i>
+              <span class="hide-mobile">Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="settings.html"
+            >
+              <i class="fa-solid fa-gear fa-fw"></i>
+              <span class="hide-mobile">Settings</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="profile.html"
+            >
+              <i class="fa-regular fa-user fa-fw"></i>
+              <span class="hide-mobile">Profile</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="projects.html"
+            >
+              <i class="fa-solid fa-diagram-project fa-fw"></i>
+              <span class="hide-mobile">Projects</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="courses.html"
+            >
+              <i class="fa-solid fa-graduation-cap fa-fw"></i>
+              <span class="hide-mobile">Courses</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="active d-flex align-center fs-14 c-black rad-6 p-10"
+              href="friends.html"
+            >
+              <i class="fa-regular fa-circle-user fa-fw"></i>
+              <span class="hide-mobile">Friends</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="files.html"
+            >
+              <i class="fa-regular fa-file fa-fw"></i>
+              <span class="hide-mobile">Files</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="d-flex align-center fs-14 c-black rad-6 p-10"
+              href="plans.html"
+            >
+              <i class="fa-regular fa-credit-card fa-fw"></i>
+              <span class="hide-mobile">Plans</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="content w-full">
+        <!-- Start Head Section -->
+        <div class="head bg-white p-15 between-flex">
+          <div class="search p-relative">
+            <input class="p-10" type="search" placeholder="Type A Keyword" />
+          </div>
+          <div class="icons d-flex align-center">
+            <span class="notification p-relative">
+              <i class="fa-regular fa-bell fa-lg"></i>
+            </span>
+            <img src="Images/avatar.png" alt="Image" draggable="false" />
+          </div>
+        </div>
+        <!-- End Head Section -->
+        <h1 class="p-relative">Friends</h1>
+        <div class="friends-page d-grid m-20 gap-20">
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-01.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Ahmed Nasser</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">JavaScript Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>99 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>15 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>25 Articles</span>
+              </div>
+              <span class="vip fw-bold c-orange">VIP</span>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 15/5/2025</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-02.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Omar Fathy</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">Cloud Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>30 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>11 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>12 Articles</span>
+              </div>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 16/5/2025</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-03.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Omar Ahmed</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">Mobile Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>80 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>20 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>18 Articles</span>
+              </div>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 17/5/2025</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-04.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Shady Nabil</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">Back-End Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>70 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>30 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>18 Articles</span>
+              </div>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 18/5/2025</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-05.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Mohamed Ibrahim</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">Algorithm Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>80 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>30 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>18 Articles</span>
+              </div>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 19/5/2025</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-04.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Amr Hendawy</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">Back-End Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>70 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>30 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>18 Articles</span>
+              </div>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 20/5/2025</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-02.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Omar Fathy</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">Cloud Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>30 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>11 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>12 Articles</span>
+              </div>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 21/5/2025</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-05.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Mohamed Ibrahim</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">Algorithm Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>80 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>30 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>18 Articles</span>
+              </div>
+              <span class="vip fw-bold c-orange">Vip</span>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 23/5/2025</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-01.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Ahmed Nasser</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">JavaScript Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>99 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>15 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>25 Articles</span>
+              </div>
+              <span class="vip fw-bold c-orange">Vip</span>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 02/10/2021</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+          <div class="friend s-p p-relative">
+            <div class="contact">
+              <i class="fa-solid fa-phone"></i>
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="text-c">
+              <img
+                class="rad-half mt-10 mb-10 w-100 h-100"
+                src="Images/Friend/friend-03.jpg"
+                alt="Image"
+                draggable="false"
+              />
+              <h4 class="m-0">Hamza</h4>
+              <p class="c-grey fs-13 mt-5 mb-0">Front-End Developer</p>
+            </div>
+            <div class="icons fs-14 p-relative">
+              <div class="mb-10">
+                <i class="fa-regular fa-face-smile fa-fw"></i>
+                <span>80 Friends</span>
+              </div>
+              <div class="mb-10">
+                <i class="fa-solid fa-code-commit fa-fw"></i>
+                <span>20 Projects</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-newspaper fa-fw"></i>
+                <span>18 Articles</span>
+              </div>
+            </div>
+            <div class="info between-flex fs-13">
+              <span class="c-grey">Joined 25/5/2025</span>
+              <div>
+                <a class="bg-blue c-white btn-shape" href="profile.html"
+                  >Profile</a
+                >
+                <a class="bg-red c-white btn-shapeee remove">Remove</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-to-top">
+      <i class="fas fa-angle-double-up"></i>
+    </div>
+    <script src="JS/friend.js"></script>
+  </body>
+</html>
